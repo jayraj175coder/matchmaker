@@ -1,0 +1,8261 @@
+[
+  {
+    "id": "tdc-001",
+    "firstName": "Anika",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-01",
+    "age": 24,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 152,
+    "email": "anika.kapoor1@example.com",
+    "phone": "+91 9800007391",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "9 LPA",
+    "incomeLpa": 9,
+    "company": "HDFC Bank",
+    "designation": "Chartered Accountant",
+    "siblings": "No siblings",
+    "religion": "Hindu",
+    "caste": "Kayastha",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Maybe",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "Occasionally",
+    "drinking": "Occasionally",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "10 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "New Lead",
+    "matchScore": 62,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=0"
+  },
+  {
+    "id": "tdc-002",
+    "firstName": "Rohan",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1998-02-02",
+    "age": 28,
+    "country": "India",
+    "city": "Delhi",
+    "height": 166,
+    "email": "rohan.khan2@example.com",
+    "phone": "+91 9800014782",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Flipkart",
+    "designation": "Consultant",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Pathan",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      23,
+      28
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "31 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 75,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=1"
+  },
+  {
+    "id": "tdc-003",
+    "firstName": "Isha",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-03",
+    "age": 26,
+    "country": "India",
+    "city": "Pune",
+    "height": 154,
+    "email": "isha.desai3@example.com",
+    "phone": "+91 9800022173",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "11 LPA",
+    "incomeLpa": 11,
+    "company": "Zomato",
+    "designation": "Marketing Manager",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 88,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=2"
+  },
+  {
+    "id": "tdc-004",
+    "firstName": "Karan",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1996-04-04",
+    "age": 30,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 168,
+    "email": "karan.reddy4@example.com",
+    "phone": "+91 9800029564",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Deloitte",
+    "designation": "UX Designer",
+    "siblings": "1 sibling",
+    "religion": "Sikh",
+    "caste": "Ramgarhia",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      25,
+      30
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "33 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 65,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=3"
+  },
+  {
+    "id": "tdc-005",
+    "firstName": "Kavya",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-05",
+    "age": 28,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 156,
+    "email": "kavya.nair5@example.com",
+    "phone": "+91 9800036955",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Accenture",
+    "designation": "Operations Lead",
+    "siblings": "No siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 78,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=4"
+  },
+  {
+    "id": "tdc-006",
+    "firstName": "Siddharth",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1994-06-06",
+    "age": 32,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 170,
+    "email": "siddharth.singh6@example.com",
+    "phone": "+91 9800044346",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "Microsoft",
+    "designation": "Founder",
+    "siblings": "3 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      27,
+      32
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "35 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 91,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=5"
+  },
+  {
+    "id": "tdc-007",
+    "firstName": "Neha",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-07",
+    "age": 30,
+    "country": "India",
+    "city": "Chennai",
+    "height": 158,
+    "email": "neha.gupta7@example.com",
+    "phone": "+91 9800051737",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Byju's",
+    "designation": "Software Engineer",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Rajput",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 68,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=6"
+  },
+  {
+    "id": "tdc-008",
+    "firstName": "Nikhil",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1992-08-08",
+    "age": 34,
+    "country": "India",
+    "city": "Delhi",
+    "height": 172,
+    "email": "nikhil.joshi8@example.com",
+    "phone": "+91 9800059128",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Apollo Hospitals",
+    "designation": "Product Manager",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Shia",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      29,
+      34
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "7 LPA",
+      "37 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 81,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=7"
+  },
+  {
+    "id": "tdc-009",
+    "firstName": "Tanya",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-09",
+    "age": 32,
+    "country": "India",
+    "city": "Pune",
+    "height": 160,
+    "email": "tanya.chatterjee9@example.com",
+    "phone": "+91 9800066519",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "Wipro",
+    "designation": "Data Analyst",
+    "siblings": "No siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 94,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=8"
+  },
+  {
+    "id": "tdc-010",
+    "firstName": "Ayaan",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1990-10-10",
+    "age": 36,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 174,
+    "email": "ayaan.thomas10@example.com",
+    "phone": "+91 9800073910",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "Infosys",
+    "designation": "Doctor",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      31,
+      36
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "9 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 71,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=9"
+  },
+  {
+    "id": "tdc-011",
+    "firstName": "Sara",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-11",
+    "age": 34,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 162,
+    "email": "sara.bose11@example.com",
+    "phone": "+91 9800081301",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Tata Consultancy Services",
+    "designation": "Chartered Accountant",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 84,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=10"
+  },
+  {
+    "id": "tdc-012",
+    "firstName": "Aarav",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1988-12-12",
+    "age": 38,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 176,
+    "email": "aarav.malhotra12@example.com",
+    "phone": "+91 9800088692",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Reliance",
+    "designation": "Consultant",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Agarwal",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      33,
+      38
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 97,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=11"
+  },
+  {
+    "id": "tdc-013",
+    "firstName": "Aanya",
+    "lastName": "Jain",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-13",
+    "age": 24,
+    "country": "India",
+    "city": "Chennai",
+    "height": 164,
+    "email": "aanya.jain13@example.com",
+    "phone": "+91 9800096083",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "HDFC Bank",
+    "designation": "Marketing Manager",
+    "siblings": "No siblings",
+    "religion": "Muslim",
+    "caste": "Syed",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 74,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=12"
+  },
+  {
+    "id": "tdc-014",
+    "firstName": "Vihaan",
+    "lastName": "Sharma",
+    "gender": "Male",
+    "dateOfBirth": "1999-02-14",
+    "age": 27,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 178,
+    "email": "vihaan.sharma14@example.com",
+    "phone": "+91 9800103474",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "Flipkart",
+    "designation": "UX Designer",
+    "siblings": "2 siblings",
+    "religion": "Christian",
+    "caste": "Catholic",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      22,
+      27
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 87,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=13"
+  },
+  {
+    "id": "tdc-015",
+    "firstName": "Saanvi",
+    "lastName": "Mehta",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-15",
+    "age": 26,
+    "country": "India",
+    "city": "Pune",
+    "height": 166,
+    "email": "saanvi.mehta15@example.com",
+    "phone": "+91 9800110865",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Zomato",
+    "designation": "Operations Lead",
+    "siblings": "3 siblings",
+    "religion": "Sikh",
+    "caste": "Khatri",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 64,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=14"
+  },
+  {
+    "id": "tdc-016",
+    "firstName": "Kabir",
+    "lastName": "Patel",
+    "gender": "Male",
+    "dateOfBirth": "1997-04-16",
+    "age": 29,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 180,
+    "email": "kabir.patel16@example.com",
+    "phone": "+91 9800118256",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Deloitte",
+    "designation": "Founder",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "No",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 77,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=15"
+  },
+  {
+    "id": "tdc-017",
+    "firstName": "Meera",
+    "lastName": "Iyer",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-17",
+    "age": 28,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 168,
+    "email": "meera.iyer17@example.com",
+    "phone": "+91 9800125647",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "Accenture",
+    "designation": "Software Engineer",
+    "siblings": "No siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 90,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=16"
+  },
+  {
+    "id": "tdc-018",
+    "firstName": "Ishaan",
+    "lastName": "Rao",
+    "gender": "Male",
+    "dateOfBirth": "1995-06-18",
+    "age": 31,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 182,
+    "email": "ishaan.rao18@example.com",
+    "phone": "+91 9800133038",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "Microsoft",
+    "designation": "Product Manager",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Nair",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "Match Sent",
+    "matchScore": 67,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=17"
+  },
+  {
+    "id": "tdc-019",
+    "firstName": "Diya",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-19",
+    "age": 30,
+    "country": "India",
+    "city": "Chennai",
+    "height": 170,
+    "email": "diya.kapoor19@example.com",
+    "phone": "+91 9800140429",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Byju's",
+    "designation": "Data Analyst",
+    "siblings": "1 sibling",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 80,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=18"
+  },
+  {
+    "id": "tdc-020",
+    "firstName": "Dev",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1993-08-20",
+    "age": 33,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 184,
+    "email": "dev.khan20@example.com",
+    "phone": "+91 9800147820",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Apollo Hospitals",
+    "designation": "Doctor",
+    "siblings": "2 siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 93,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=19"
+  },
+  {
+    "id": "tdc-021",
+    "firstName": "Priya",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-21",
+    "age": 32,
+    "country": "India",
+    "city": "Delhi",
+    "height": 172,
+    "email": "priya.desai21@example.com",
+    "phone": "+91 9800155211",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "Wipro",
+    "designation": "Chartered Accountant",
+    "siblings": "No siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 70,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=20"
+  },
+  {
+    "id": "tdc-022",
+    "firstName": "Yash",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1991-10-22",
+    "age": 35,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 186,
+    "email": "yash.reddy22@example.com",
+    "phone": "+91 9800162602",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "Infosys",
+    "designation": "Consultant",
+    "siblings": "1 sibling",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 83,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=21"
+  },
+  {
+    "id": "tdc-023",
+    "firstName": "Avni",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-23",
+    "age": 34,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 152,
+    "email": "avni.nair23@example.com",
+    "phone": "+91 9800169993",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Tata Consultancy Services",
+    "designation": "Marketing Manager",
+    "siblings": "2 siblings",
+    "religion": "Hindu",
+    "caste": "Maratha",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 96,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=22"
+  },
+  {
+    "id": "tdc-024",
+    "firstName": "Rahul",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1989-12-24",
+    "age": 37,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 188,
+    "email": "rahul.singh24@example.com",
+    "phone": "+91 9800177384",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Reliance",
+    "designation": "UX Designer",
+    "siblings": "3 siblings",
+    "religion": "Muslim",
+    "caste": "Shia",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Widowed",
+    "journeyStatus": "Match Sent",
+    "matchScore": 73,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=23"
+  },
+  {
+    "id": "tdc-025",
+    "firstName": "Zoya",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-25",
+    "age": 24,
+    "country": "India",
+    "city": "Chennai",
+    "height": 154,
+    "email": "zoya.gupta25@example.com",
+    "phone": "+91 9800184775",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "HDFC Bank",
+    "designation": "Operations Lead",
+    "siblings": "No siblings",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 86,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=24"
+  },
+  {
+    "id": "tdc-026",
+    "firstName": "Vivaan",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1987-02-26",
+    "age": 39,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 166,
+    "email": "vivaan.joshi26@example.com",
+    "phone": "+91 9800192166",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "37 LPA",
+    "incomeLpa": 37,
+    "company": "Flipkart",
+    "designation": "Founder",
+    "siblings": "2 siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 63,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=25"
+  },
+  {
+    "id": "tdc-027",
+    "firstName": "Naina",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-27",
+    "age": 26,
+    "country": "India",
+    "city": "Delhi",
+    "height": 156,
+    "email": "naina.chatterjee27@example.com",
+    "phone": "+91 9800199557",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Zomato",
+    "designation": "Software Engineer",
+    "siblings": "3 siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 76,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=26"
+  },
+  {
+    "id": "tdc-028",
+    "firstName": "Arjun",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1998-04-01",
+    "age": 28,
+    "country": "India",
+    "city": "Pune",
+    "height": 168,
+    "email": "arjun.thomas28@example.com",
+    "phone": "+91 9800206948",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "39 LPA",
+    "incomeLpa": 39,
+    "company": "Deloitte",
+    "designation": "Product Manager",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Rajput",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      23,
+      28
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 89,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=27"
+  },
+  {
+    "id": "tdc-029",
+    "firstName": "Riya",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-02",
+    "age": 28,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 158,
+    "email": "riya.bose29@example.com",
+    "phone": "+91 9800214339",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "9 LPA",
+    "incomeLpa": 9,
+    "company": "Accenture",
+    "designation": "Data Analyst",
+    "siblings": "No siblings",
+    "religion": "Muslim",
+    "caste": "Syed",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "10 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 66,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=28"
+  },
+  {
+    "id": "tdc-030",
+    "firstName": "Aditya",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1996-06-03",
+    "age": 30,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 170,
+    "email": "aditya.malhotra30@example.com",
+    "phone": "+91 9800221730",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "41 LPA",
+    "incomeLpa": 41,
+    "company": "Microsoft",
+    "designation": "Doctor",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      25,
+      30
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 79,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=29"
+  },
+  {
+    "id": "tdc-031",
+    "firstName": "Anika",
+    "lastName": "Jain",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-04",
+    "age": 30,
+    "country": "India",
+    "city": "Chennai",
+    "height": 160,
+    "email": "anika.jain31@example.com",
+    "phone": "+91 9800229121",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "11 LPA",
+    "incomeLpa": 11,
+    "company": "Byju's",
+    "designation": "Chartered Accountant",
+    "siblings": "1 sibling",
+    "religion": "Sikh",
+    "caste": "Ramgarhia",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Maybe",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 92,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=30"
+  },
+  {
+    "id": "tdc-032",
+    "firstName": "Rohan",
+    "lastName": "Sharma",
+    "gender": "Male",
+    "dateOfBirth": "1994-08-05",
+    "age": 32,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 172,
+    "email": "rohan.sharma32@example.com",
+    "phone": "+91 9800236512",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "43 LPA",
+    "incomeLpa": 43,
+    "company": "Apollo Hospitals",
+    "designation": "Consultant",
+    "siblings": "2 siblings",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      27,
+      32
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 69,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=31"
+  },
+  {
+    "id": "tdc-033",
+    "firstName": "Isha",
+    "lastName": "Mehta",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-06",
+    "age": 32,
+    "country": "India",
+    "city": "Delhi",
+    "height": 162,
+    "email": "isha.mehta33@example.com",
+    "phone": "+91 9800243903",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Wipro",
+    "designation": "Marketing Manager",
+    "siblings": "No siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 82,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=32"
+  },
+  {
+    "id": "tdc-034",
+    "firstName": "Karan",
+    "lastName": "Patel",
+    "gender": "Male",
+    "dateOfBirth": "1992-10-07",
+    "age": 34,
+    "country": "India",
+    "city": "Pune",
+    "height": 174,
+    "email": "karan.patel34@example.com",
+    "phone": "+91 9800251294",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "45 LPA",
+    "incomeLpa": 45,
+    "company": "Infosys",
+    "designation": "UX Designer",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Brahmin",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Jain",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      29,
+      34
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 95,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=33"
+  },
+  {
+    "id": "tdc-035",
+    "firstName": "Kavya",
+    "lastName": "Iyer",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-08",
+    "age": 34,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 164,
+    "email": "kavya.iyer35@example.com",
+    "phone": "+91 9800258685",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Tata Consultancy Services",
+    "designation": "Operations Lead",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Sunni",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "Active Search",
+    "matchScore": 72,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=34"
+  },
+  {
+    "id": "tdc-036",
+    "firstName": "Siddharth",
+    "lastName": "Rao",
+    "gender": "Male",
+    "dateOfBirth": "1990-12-09",
+    "age": 36,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 176,
+    "email": "siddharth.rao36@example.com",
+    "phone": "+91 9800266076",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "47 LPA",
+    "incomeLpa": 47,
+    "company": "Reliance",
+    "designation": "Founder",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      31,
+      36
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 85,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=35"
+  },
+  {
+    "id": "tdc-037",
+    "firstName": "Neha",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-10",
+    "age": 24,
+    "country": "India",
+    "city": "Chennai",
+    "height": 166,
+    "email": "neha.kapoor37@example.com",
+    "phone": "+91 9800273467",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "HDFC Bank",
+    "designation": "Software Engineer",
+    "siblings": "No siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 62,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=36"
+  },
+  {
+    "id": "tdc-038",
+    "firstName": "Nikhil",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1988-02-11",
+    "age": 38,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 178,
+    "email": "nikhil.khan38@example.com",
+    "phone": "+91 9800280858",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "49 LPA",
+    "incomeLpa": 49,
+    "company": "Flipkart",
+    "designation": "Product Manager",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      33,
+      38
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "37 LPA",
+      "67 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 75,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=37"
+  },
+  {
+    "id": "tdc-039",
+    "firstName": "Tanya",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-12",
+    "age": 26,
+    "country": "India",
+    "city": "Delhi",
+    "height": 168,
+    "email": "tanya.desai39@example.com",
+    "phone": "+91 9800288249",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Zomato",
+    "designation": "Data Analyst",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Nair",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 88,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=38"
+  },
+  {
+    "id": "tdc-040",
+    "firstName": "Ayaan",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1999-04-13",
+    "age": 27,
+    "country": "India",
+    "city": "Pune",
+    "height": 180,
+    "email": "ayaan.reddy40@example.com",
+    "phone": "+91 9800295640",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "51 LPA",
+    "incomeLpa": 51,
+    "company": "Deloitte",
+    "designation": "Doctor",
+    "siblings": "1 sibling",
+    "religion": "Muslim",
+    "caste": "Shia",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      22,
+      27
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "39 LPA",
+      "69 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 65,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=39"
+  },
+  {
+    "id": "tdc-041",
+    "firstName": "Sara",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-14",
+    "age": 28,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 170,
+    "email": "sara.nair41@example.com",
+    "phone": "+91 9800303031",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "Accenture",
+    "designation": "Chartered Accountant",
+    "siblings": "No siblings",
+    "religion": "Christian",
+    "caste": "Catholic",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 78,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=40"
+  },
+  {
+    "id": "tdc-042",
+    "firstName": "Aarav",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1997-06-15",
+    "age": 29,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 182,
+    "email": "aarav.singh42@example.com",
+    "phone": "+91 9800310422",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "53 LPA",
+    "incomeLpa": 53,
+    "company": "Microsoft",
+    "designation": "Consultant",
+    "siblings": "3 siblings",
+    "religion": "Sikh",
+    "caste": "Khatri",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "41 LPA",
+      "71 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 91,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=41"
+  },
+  {
+    "id": "tdc-043",
+    "firstName": "Aanya",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-16",
+    "age": 30,
+    "country": "India",
+    "city": "Chennai",
+    "height": 172,
+    "email": "aanya.gupta43@example.com",
+    "phone": "+91 9800317813",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Byju's",
+    "designation": "Marketing Manager",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 68,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=42"
+  },
+  {
+    "id": "tdc-044",
+    "firstName": "Vihaan",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1995-08-17",
+    "age": 31,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 184,
+    "email": "vihaan.joshi44@example.com",
+    "phone": "+91 9800325204",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Apollo Hospitals",
+    "designation": "UX Designer",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "31 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 81,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=43"
+  },
+  {
+    "id": "tdc-045",
+    "firstName": "Saanvi",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-18",
+    "age": 32,
+    "country": "India",
+    "city": "Delhi",
+    "height": 152,
+    "email": "saanvi.chatterjee45@example.com",
+    "phone": "+91 9800332595",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "Wipro",
+    "designation": "Operations Lead",
+    "siblings": "No siblings",
+    "religion": "Hindu",
+    "caste": "Reddy",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 94,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=44"
+  },
+  {
+    "id": "tdc-046",
+    "firstName": "Kabir",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1993-10-19",
+    "age": 33,
+    "country": "India",
+    "city": "Pune",
+    "height": 186,
+    "email": "kabir.thomas46@example.com",
+    "phone": "+91 9800339986",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Infosys",
+    "designation": "Founder",
+    "siblings": "1 sibling",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "No",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "33 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 71,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=45"
+  },
+  {
+    "id": "tdc-047",
+    "firstName": "Meera",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-20",
+    "age": 34,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 154,
+    "email": "meera.bose47@example.com",
+    "phone": "+91 9800347377",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Tata Consultancy Services",
+    "designation": "Software Engineer",
+    "siblings": "2 siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Widowed",
+    "journeyStatus": "Verified",
+    "matchScore": 84,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=46"
+  },
+  {
+    "id": "tdc-048",
+    "firstName": "Ishaan",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1991-12-21",
+    "age": 35,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 188,
+    "email": "ishaan.malhotra48@example.com",
+    "phone": "+91 9800354768",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "Reliance",
+    "designation": "Product Manager",
+    "siblings": "3 siblings",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "35 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 97,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=47"
+  },
+  {
+    "id": "tdc-049",
+    "firstName": "Diya",
+    "lastName": "Jain",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-22",
+    "age": 24,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 156,
+    "email": "diya.jain49@example.com",
+    "phone": "+91 9800362159",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "HDFC Bank",
+    "designation": "Data Analyst",
+    "siblings": "No siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 74,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=48"
+  },
+  {
+    "id": "tdc-050",
+    "firstName": "Dev",
+    "lastName": "Sharma",
+    "gender": "Male",
+    "dateOfBirth": "1989-02-23",
+    "age": 37,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 166,
+    "email": "dev.sharma50@example.com",
+    "phone": "+91 9800369550",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Flipkart",
+    "designation": "Doctor",
+    "siblings": "2 siblings",
+    "religion": "Hindu",
+    "caste": "Kayastha",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "7 LPA",
+      "37 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 87,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=49"
+  },
+  {
+    "id": "tdc-051",
+    "firstName": "Priya",
+    "lastName": "Mehta",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-24",
+    "age": 26,
+    "country": "India",
+    "city": "Delhi",
+    "height": 158,
+    "email": "priya.mehta51@example.com",
+    "phone": "+91 9800376941",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Zomato",
+    "designation": "Chartered Accountant",
+    "siblings": "3 siblings",
+    "religion": "Muslim",
+    "caste": "Sunni",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 64,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=50"
+  },
+  {
+    "id": "tdc-052",
+    "firstName": "Yash",
+    "lastName": "Patel",
+    "gender": "Male",
+    "dateOfBirth": "1987-04-25",
+    "age": 39,
+    "country": "India",
+    "city": "Pune",
+    "height": 168,
+    "email": "yash.patel52@example.com",
+    "phone": "+91 9800384332",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "Deloitte",
+    "designation": "Consultant",
+    "siblings": "1 sibling",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "9 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "New Lead",
+    "matchScore": 77,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=51"
+  },
+  {
+    "id": "tdc-053",
+    "firstName": "Avni",
+    "lastName": "Iyer",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-26",
+    "age": 28,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 160,
+    "email": "avni.iyer53@example.com",
+    "phone": "+91 9800391723",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "Accenture",
+    "designation": "Marketing Manager",
+    "siblings": "No siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 90,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=52"
+  },
+  {
+    "id": "tdc-054",
+    "firstName": "Rahul",
+    "lastName": "Rao",
+    "gender": "Male",
+    "dateOfBirth": "1998-06-27",
+    "age": 28,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 170,
+    "email": "rahul.rao54@example.com",
+    "phone": "+91 9800399114",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Microsoft",
+    "designation": "UX Designer",
+    "siblings": "3 siblings",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      23,
+      28
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 67,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=53"
+  },
+  {
+    "id": "tdc-055",
+    "firstName": "Zoya",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-01",
+    "age": 30,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 162,
+    "email": "zoya.kapoor55@example.com",
+    "phone": "+91 9800406505",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Byju's",
+    "designation": "Operations Lead",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Brahmin",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 80,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=54"
+  },
+  {
+    "id": "tdc-056",
+    "firstName": "Vivaan",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1996-08-02",
+    "age": 30,
+    "country": "India",
+    "city": "Chennai",
+    "height": 172,
+    "email": "vivaan.khan56@example.com",
+    "phone": "+91 9800413896",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "Apollo Hospitals",
+    "designation": "Founder",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Shia",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      25,
+      30
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 93,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=55"
+  },
+  {
+    "id": "tdc-057",
+    "firstName": "Naina",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-03",
+    "age": 32,
+    "country": "India",
+    "city": "Delhi",
+    "height": 164,
+    "email": "naina.desai57@example.com",
+    "phone": "+91 9800421287",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "9 LPA",
+    "incomeLpa": 9,
+    "company": "Wipro",
+    "designation": "Software Engineer",
+    "siblings": "No siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "10 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 70,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=56"
+  },
+  {
+    "id": "tdc-058",
+    "firstName": "Arjun",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1994-10-04",
+    "age": 32,
+    "country": "India",
+    "city": "Pune",
+    "height": 174,
+    "email": "arjun.reddy58@example.com",
+    "phone": "+91 9800428678",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Infosys",
+    "designation": "Product Manager",
+    "siblings": "1 sibling",
+    "religion": "Sikh",
+    "caste": "Ramgarhia",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      27,
+      32
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 83,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=57"
+  },
+  {
+    "id": "tdc-059",
+    "firstName": "Riya",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-05",
+    "age": 34,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 166,
+    "email": "riya.nair59@example.com",
+    "phone": "+91 9800436069",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "11 LPA",
+    "incomeLpa": 11,
+    "company": "Tata Consultancy Services",
+    "designation": "Data Analyst",
+    "siblings": "2 siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 96,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=58"
+  },
+  {
+    "id": "tdc-060",
+    "firstName": "Aditya",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1992-12-06",
+    "age": 34,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 176,
+    "email": "aditya.singh60@example.com",
+    "phone": "+91 9800443460",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "Reliance",
+    "designation": "Doctor",
+    "siblings": "3 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      29,
+      34
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 73,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=59"
+  },
+  {
+    "id": "tdc-061",
+    "firstName": "Anika",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-07",
+    "age": 24,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 168,
+    "email": "anika.gupta61@example.com",
+    "phone": "+91 9800450851",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "HDFC Bank",
+    "designation": "Chartered Accountant",
+    "siblings": "No siblings",
+    "religion": "Hindu",
+    "caste": "Agarwal",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Maybe",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 86,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=60"
+  },
+  {
+    "id": "tdc-062",
+    "firstName": "Rohan",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1990-02-08",
+    "age": 36,
+    "country": "India",
+    "city": "Chennai",
+    "height": 178,
+    "email": "rohan.joshi62@example.com",
+    "phone": "+91 9800458242",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Flipkart",
+    "designation": "Consultant",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Pathan",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      31,
+      36
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 63,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=61"
+  },
+  {
+    "id": "tdc-063",
+    "firstName": "Isha",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-09",
+    "age": 26,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 170,
+    "email": "isha.chatterjee63@example.com",
+    "phone": "+91 9800465633",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Zomato",
+    "designation": "Marketing Manager",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 76,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=62"
+  },
+  {
+    "id": "tdc-064",
+    "firstName": "Karan",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1988-04-10",
+    "age": 38,
+    "country": "India",
+    "city": "Pune",
+    "height": 180,
+    "email": "karan.thomas64@example.com",
+    "phone": "+91 9800473024",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "Deloitte",
+    "designation": "UX Designer",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      33,
+      38
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 89,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=63"
+  },
+  {
+    "id": "tdc-065",
+    "firstName": "Kavya",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-11",
+    "age": 28,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 172,
+    "email": "kavya.bose65@example.com",
+    "phone": "+91 9800480415",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "Accenture",
+    "designation": "Operations Lead",
+    "siblings": "No siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 66,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=64"
+  },
+  {
+    "id": "tdc-066",
+    "firstName": "Siddharth",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1999-06-12",
+    "age": 27,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 182,
+    "email": "siddharth.malhotra66@example.com",
+    "phone": "+91 9800487806",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Microsoft",
+    "designation": "Founder",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Reddy",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      22,
+      27
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 79,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=65"
+  },
+  {
+    "id": "tdc-067",
+    "firstName": "Neha",
+    "lastName": "Jain",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-13",
+    "age": 30,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 152,
+    "email": "neha.jain67@example.com",
+    "phone": "+91 9800495197",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Byju's",
+    "designation": "Software Engineer",
+    "siblings": "1 sibling",
+    "religion": "Muslim",
+    "caste": "Sunni",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Eggetarian",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 92,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=66"
+  },
+  {
+    "id": "tdc-068",
+    "firstName": "Nikhil",
+    "lastName": "Sharma",
+    "gender": "Male",
+    "dateOfBirth": "1997-08-14",
+    "age": 29,
+    "country": "India",
+    "city": "Chennai",
+    "height": 184,
+    "email": "nikhil.sharma68@example.com",
+    "phone": "+91 9800502588",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "37 LPA",
+    "incomeLpa": 37,
+    "company": "Apollo Hospitals",
+    "designation": "Product Manager",
+    "siblings": "2 siblings",
+    "religion": "Christian",
+    "caste": "Catholic",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 69,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=67"
+  },
+  {
+    "id": "tdc-069",
+    "firstName": "Tanya",
+    "lastName": "Mehta",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-15",
+    "age": 32,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 154,
+    "email": "tanya.mehta69@example.com",
+    "phone": "+91 9800509979",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "Wipro",
+    "designation": "Data Analyst",
+    "siblings": "No siblings",
+    "religion": "Sikh",
+    "caste": "Khatri",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "Match Sent",
+    "matchScore": 82,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=68"
+  },
+  {
+    "id": "tdc-070",
+    "firstName": "Ayaan",
+    "lastName": "Patel",
+    "gender": "Male",
+    "dateOfBirth": "1995-10-16",
+    "age": 31,
+    "country": "India",
+    "city": "Delhi",
+    "height": 186,
+    "email": "ayaan.patel70@example.com",
+    "phone": "+91 9800517370",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "39 LPA",
+    "incomeLpa": 39,
+    "company": "Infosys",
+    "designation": "Doctor",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Widowed",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 95,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=69"
+  },
+  {
+    "id": "tdc-071",
+    "firstName": "Sara",
+    "lastName": "Iyer",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-17",
+    "age": 34,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 156,
+    "email": "sara.iyer71@example.com",
+    "phone": "+91 9800524761",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Tata Consultancy Services",
+    "designation": "Chartered Accountant",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 72,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=70"
+  },
+  {
+    "id": "tdc-072",
+    "firstName": "Aarav",
+    "lastName": "Rao",
+    "gender": "Male",
+    "dateOfBirth": "1993-12-18",
+    "age": 33,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 188,
+    "email": "aarav.rao72@example.com",
+    "phone": "+91 9800532152",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "41 LPA",
+    "incomeLpa": 41,
+    "company": "Reliance",
+    "designation": "Consultant",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Maratha",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 85,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=71"
+  },
+  {
+    "id": "tdc-073",
+    "firstName": "Aanya",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-19",
+    "age": 24,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 158,
+    "email": "aanya.kapoor73@example.com",
+    "phone": "+91 9800539543",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "HDFC Bank",
+    "designation": "Marketing Manager",
+    "siblings": "No siblings",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 62,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=72"
+  },
+  {
+    "id": "tdc-074",
+    "firstName": "Vihaan",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1991-02-20",
+    "age": 35,
+    "country": "India",
+    "city": "Chennai",
+    "height": 166,
+    "email": "vihaan.khan74@example.com",
+    "phone": "+91 9800546934",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "43 LPA",
+    "incomeLpa": 43,
+    "company": "Flipkart",
+    "designation": "UX Designer",
+    "siblings": "2 siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 75,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=73"
+  },
+  {
+    "id": "tdc-075",
+    "firstName": "Saanvi",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-21",
+    "age": 26,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 160,
+    "email": "saanvi.desai75@example.com",
+    "phone": "+91 9800554325",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Zomato",
+    "designation": "Operations Lead",
+    "siblings": "3 siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 88,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=74"
+  },
+  {
+    "id": "tdc-076",
+    "firstName": "Kabir",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1989-04-22",
+    "age": 37,
+    "country": "India",
+    "city": "Delhi",
+    "height": 168,
+    "email": "kabir.reddy76@example.com",
+    "phone": "+91 9800561716",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "45 LPA",
+    "incomeLpa": 45,
+    "company": "Deloitte",
+    "designation": "Founder",
+    "siblings": "1 sibling",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "No",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 65,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=75"
+  },
+  {
+    "id": "tdc-077",
+    "firstName": "Meera",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-23",
+    "age": 28,
+    "country": "India",
+    "city": "Pune",
+    "height": 162,
+    "email": "meera.nair77@example.com",
+    "phone": "+91 9800569107",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "Accenture",
+    "designation": "Software Engineer",
+    "siblings": "No siblings",
+    "religion": "Hindu",
+    "caste": "Rajput",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 78,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=76"
+  },
+  {
+    "id": "tdc-078",
+    "firstName": "Ishaan",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1987-06-24",
+    "age": 39,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 170,
+    "email": "ishaan.singh78@example.com",
+    "phone": "+91 9800576498",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "47 LPA",
+    "incomeLpa": 47,
+    "company": "Microsoft",
+    "designation": "Product Manager",
+    "siblings": "3 siblings",
+    "religion": "Muslim",
+    "caste": "Pathan",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "Occasionally",
+    "drinking": "Occasionally",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 91,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=77"
+  },
+  {
+    "id": "tdc-079",
+    "firstName": "Diya",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-25",
+    "age": 30,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 164,
+    "email": "diya.gupta79@example.com",
+    "phone": "+91 9800583889",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Byju's",
+    "designation": "Data Analyst",
+    "siblings": "1 sibling",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 68,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=78"
+  },
+  {
+    "id": "tdc-080",
+    "firstName": "Dev",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1998-08-26",
+    "age": 28,
+    "country": "India",
+    "city": "Chennai",
+    "height": 172,
+    "email": "dev.joshi80@example.com",
+    "phone": "+91 9800591280",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "49 LPA",
+    "incomeLpa": 49,
+    "company": "Apollo Hospitals",
+    "designation": "Doctor",
+    "siblings": "2 siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      23,
+      28
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "37 LPA",
+      "67 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 81,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=79"
+  },
+  {
+    "id": "tdc-081",
+    "firstName": "Priya",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-27",
+    "age": 32,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 166,
+    "email": "priya.chatterjee81@example.com",
+    "phone": "+91 9800598671",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "Wipro",
+    "designation": "Chartered Accountant",
+    "siblings": "No siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 94,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=80"
+  },
+  {
+    "id": "tdc-082",
+    "firstName": "Yash",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1996-10-01",
+    "age": 30,
+    "country": "India",
+    "city": "Delhi",
+    "height": 174,
+    "email": "yash.thomas82@example.com",
+    "phone": "+91 9800606062",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "51 LPA",
+    "incomeLpa": 51,
+    "company": "Infosys",
+    "designation": "Consultant",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Agarwal",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      25,
+      30
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "39 LPA",
+      "69 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 71,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=81"
+  },
+  {
+    "id": "tdc-083",
+    "firstName": "Avni",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-02",
+    "age": 34,
+    "country": "India",
+    "city": "Pune",
+    "height": 168,
+    "email": "avni.bose83@example.com",
+    "phone": "+91 9800613453",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Tata Consultancy Services",
+    "designation": "Marketing Manager",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Sunni",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 84,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=82"
+  },
+  {
+    "id": "tdc-084",
+    "firstName": "Rahul",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1994-12-03",
+    "age": 32,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 176,
+    "email": "rahul.malhotra84@example.com",
+    "phone": "+91 9800620844",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "53 LPA",
+    "incomeLpa": 53,
+    "company": "Reliance",
+    "designation": "UX Designer",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      27,
+      32
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "41 LPA",
+      "71 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 97,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=83"
+  },
+  {
+    "id": "tdc-085",
+    "firstName": "Zoya",
+    "lastName": "Jain",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-04",
+    "age": 24,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 170,
+    "email": "zoya.jain85@example.com",
+    "phone": "+91 9800628235",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "9 LPA",
+    "incomeLpa": 9,
+    "company": "HDFC Bank",
+    "designation": "Operations Lead",
+    "siblings": "No siblings",
+    "religion": "Sikh",
+    "caste": "Ramgarhia",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "10 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 74,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=84"
+  },
+  {
+    "id": "tdc-086",
+    "firstName": "Vivaan",
+    "lastName": "Sharma",
+    "gender": "Male",
+    "dateOfBirth": "1992-02-05",
+    "age": 34,
+    "country": "India",
+    "city": "Chennai",
+    "height": 178,
+    "email": "vivaan.sharma86@example.com",
+    "phone": "+91 9800635626",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Flipkart",
+    "designation": "Founder",
+    "siblings": "2 siblings",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      29,
+      34
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "31 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "Active Search",
+    "matchScore": 87,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=85"
+  },
+  {
+    "id": "tdc-087",
+    "firstName": "Naina",
+    "lastName": "Mehta",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-06",
+    "age": 26,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 172,
+    "email": "naina.mehta87@example.com",
+    "phone": "+91 9800643017",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "11 LPA",
+    "incomeLpa": 11,
+    "company": "Zomato",
+    "designation": "Software Engineer",
+    "siblings": "3 siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 64,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=86"
+  },
+  {
+    "id": "tdc-088",
+    "firstName": "Arjun",
+    "lastName": "Patel",
+    "gender": "Male",
+    "dateOfBirth": "1990-04-07",
+    "age": 36,
+    "country": "India",
+    "city": "Delhi",
+    "height": 180,
+    "email": "arjun.patel88@example.com",
+    "phone": "+91 9800650408",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Deloitte",
+    "designation": "Product Manager",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Nair",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      31,
+      36
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "33 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 77,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=87"
+  },
+  {
+    "id": "tdc-089",
+    "firstName": "Riya",
+    "lastName": "Iyer",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-08",
+    "age": 28,
+    "country": "India",
+    "city": "Pune",
+    "height": 152,
+    "email": "riya.iyer89@example.com",
+    "phone": "+91 9800657799",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Accenture",
+    "designation": "Data Analyst",
+    "siblings": "No siblings",
+    "religion": "Muslim",
+    "caste": "Syed",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 90,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=88"
+  },
+  {
+    "id": "tdc-090",
+    "firstName": "Aditya",
+    "lastName": "Rao",
+    "gender": "Male",
+    "dateOfBirth": "1988-06-09",
+    "age": 38,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 182,
+    "email": "aditya.rao90@example.com",
+    "phone": "+91 9800665190",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "Microsoft",
+    "designation": "Doctor",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      33,
+      38
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "6 LPA",
+      "35 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 67,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=89"
+  },
+  {
+    "id": "tdc-091",
+    "firstName": "Anika",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-10",
+    "age": 30,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 154,
+    "email": "anika.kapoor91@example.com",
+    "phone": "+91 9800672581",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Byju's",
+    "designation": "Chartered Accountant",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Maybe",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 80,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=90"
+  },
+  {
+    "id": "tdc-092",
+    "firstName": "Rohan",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1999-08-11",
+    "age": 27,
+    "country": "India",
+    "city": "Chennai",
+    "height": 184,
+    "email": "rohan.khan92@example.com",
+    "phone": "+91 9800679972",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Apollo Hospitals",
+    "designation": "Consultant",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      22,
+      27
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "7 LPA",
+      "37 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 93,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=91"
+  },
+  {
+    "id": "tdc-093",
+    "firstName": "Isha",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-12",
+    "age": 32,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 156,
+    "email": "isha.desai93@example.com",
+    "phone": "+91 9800687363",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "17 LPA",
+    "incomeLpa": 17,
+    "company": "Wipro",
+    "designation": "Marketing Manager",
+    "siblings": "No siblings",
+    "religion": "Hindu",
+    "caste": "Maratha",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Widowed",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 70,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=92"
+  },
+  {
+    "id": "tdc-094",
+    "firstName": "Karan",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1997-10-13",
+    "age": 29,
+    "country": "India",
+    "city": "Delhi",
+    "height": 186,
+    "email": "karan.reddy94@example.com",
+    "phone": "+91 9800694754",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "Infosys",
+    "designation": "UX Designer",
+    "siblings": "1 sibling",
+    "religion": "Muslim",
+    "caste": "Pathan",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "9 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 83,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=93"
+  },
+  {
+    "id": "tdc-095",
+    "firstName": "Kavya",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-14",
+    "age": 34,
+    "country": "India",
+    "city": "Pune",
+    "height": 158,
+    "email": "kavya.nair95@example.com",
+    "phone": "+91 9800702145",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "19 LPA",
+    "incomeLpa": 19,
+    "company": "Tata Consultancy Services",
+    "designation": "Operations Lead",
+    "siblings": "2 siblings",
+    "religion": "Christian",
+    "caste": "Catholic",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 96,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=94"
+  },
+  {
+    "id": "tdc-096",
+    "firstName": "Siddharth",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1995-12-15",
+    "age": 31,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 188,
+    "email": "siddharth.singh96@example.com",
+    "phone": "+91 9800709536",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Reliance",
+    "designation": "Founder",
+    "siblings": "3 siblings",
+    "religion": "Sikh",
+    "caste": "Khatri",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 73,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=95"
+  },
+  {
+    "id": "tdc-097",
+    "firstName": "Neha",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-16",
+    "age": 24,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 160,
+    "email": "neha.gupta97@example.com",
+    "phone": "+91 9800716927",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "21 LPA",
+    "incomeLpa": 21,
+    "company": "HDFC Bank",
+    "designation": "Software Engineer",
+    "siblings": "No siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 86,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=96"
+  },
+  {
+    "id": "tdc-098",
+    "firstName": "Nikhil",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1993-02-17",
+    "age": 33,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 166,
+    "email": "nikhil.joshi98@example.com",
+    "phone": "+91 9800724318",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "Flipkart",
+    "designation": "Product Manager",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 63,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=97"
+  },
+  {
+    "id": "tdc-099",
+    "firstName": "Tanya",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-18",
+    "age": 26,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 162,
+    "email": "tanya.chatterjee99@example.com",
+    "phone": "+91 9800731709",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "23 LPA",
+    "incomeLpa": 23,
+    "company": "Zomato",
+    "designation": "Data Analyst",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Kayastha",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 76,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=98"
+  },
+  {
+    "id": "tdc-100",
+    "firstName": "Ayaan",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1991-04-19",
+    "age": 35,
+    "country": "India",
+    "city": "Delhi",
+    "height": 168,
+    "email": "ayaan.thomas100@example.com",
+    "phone": "+91 9800739100",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Deloitte",
+    "designation": "Doctor",
+    "siblings": "1 sibling",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegetarian",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 89,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=99"
+  },
+  {
+    "id": "tdc-101",
+    "firstName": "Sara",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-20",
+    "age": 28,
+    "country": "India",
+    "city": "Pune",
+    "height": 164,
+    "email": "sara.bose101@example.com",
+    "phone": "+91 9800746491",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "25 LPA",
+    "incomeLpa": 25,
+    "company": "Accenture",
+    "designation": "Chartered Accountant",
+    "siblings": "No siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 66,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=100"
+  },
+  {
+    "id": "tdc-102",
+    "firstName": "Aarav",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1989-06-21",
+    "age": 37,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 170,
+    "email": "aarav.malhotra102@example.com",
+    "phone": "+91 9800753882",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "Microsoft",
+    "designation": "Consultant",
+    "siblings": "3 siblings",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "17 LPA",
+      "47 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 79,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=101"
+  },
+  {
+    "id": "tdc-103",
+    "firstName": "Aanya",
+    "lastName": "Jain",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-22",
+    "age": 30,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 166,
+    "email": "aanya.jain103@example.com",
+    "phone": "+91 9800761273",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "27 LPA",
+    "incomeLpa": 27,
+    "company": "Byju's",
+    "designation": "Marketing Manager",
+    "siblings": "1 sibling",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "New Lead",
+    "matchScore": 92,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=102"
+  },
+  {
+    "id": "tdc-104",
+    "firstName": "Vihaan",
+    "lastName": "Sharma",
+    "gender": "Male",
+    "dateOfBirth": "1987-08-23",
+    "age": 39,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 172,
+    "email": "vihaan.sharma104@example.com",
+    "phone": "+91 9800768664",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Apollo Hospitals",
+    "designation": "UX Designer",
+    "siblings": "2 siblings",
+    "religion": "Hindu",
+    "caste": "Brahmin",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "19 LPA",
+      "49 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 69,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=103"
+  },
+  {
+    "id": "tdc-105",
+    "firstName": "Saanvi",
+    "lastName": "Mehta",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-24",
+    "age": 32,
+    "country": "India",
+    "city": "Chennai",
+    "height": 168,
+    "email": "saanvi.mehta105@example.com",
+    "phone": "+91 9800776055",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "29 LPA",
+    "incomeLpa": 29,
+    "company": "Wipro",
+    "designation": "Operations Lead",
+    "siblings": "No siblings",
+    "religion": "Muslim",
+    "caste": "Syed",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 82,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=104"
+  },
+  {
+    "id": "tdc-106",
+    "firstName": "Kabir",
+    "lastName": "Patel",
+    "gender": "Male",
+    "dateOfBirth": "1998-10-25",
+    "age": 28,
+    "country": "India",
+    "city": "Delhi",
+    "height": 174,
+    "email": "kabir.patel106@example.com",
+    "phone": "+91 9800783446",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "Infosys",
+    "designation": "Founder",
+    "siblings": "1 sibling",
+    "religion": "Christian",
+    "caste": "Syrian Christian",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "No",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      23,
+      28
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "21 LPA",
+      "51 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 95,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=105"
+  },
+  {
+    "id": "tdc-107",
+    "firstName": "Meera",
+    "lastName": "Iyer",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-26",
+    "age": 34,
+    "country": "India",
+    "city": "Pune",
+    "height": 170,
+    "email": "meera.iyer107@example.com",
+    "phone": "+91 9800790837",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "31 LPA",
+    "incomeLpa": 31,
+    "company": "Tata Consultancy Services",
+    "designation": "Software Engineer",
+    "siblings": "2 siblings",
+    "religion": "Sikh",
+    "caste": "Jat Sikh",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 72,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=106"
+  },
+  {
+    "id": "tdc-108",
+    "firstName": "Ishaan",
+    "lastName": "Rao",
+    "gender": "Male",
+    "dateOfBirth": "1996-12-27",
+    "age": 30,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 176,
+    "email": "ishaan.rao108@example.com",
+    "phone": "+91 9800798228",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Reliance",
+    "designation": "Product Manager",
+    "siblings": "3 siblings",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      25,
+      30
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "23 LPA",
+      "53 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 85,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=107"
+  },
+  {
+    "id": "tdc-109",
+    "firstName": "Diya",
+    "lastName": "Kapoor",
+    "gender": "Female",
+    "dateOfBirth": "2002-01-01",
+    "age": 24,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 172,
+    "email": "diya.kapoor109@example.com",
+    "phone": "+91 9800805619",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "33 LPA",
+    "incomeLpa": 33,
+    "company": "HDFC Bank",
+    "designation": "Data Analyst",
+    "siblings": "No siblings",
+    "religion": "Hindu",
+    "caste": "Nair",
+    "wantKids": "No",
+    "openToRelocate": "No",
+    "openToPets": "Maybe",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 62,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=108"
+  },
+  {
+    "id": "tdc-110",
+    "firstName": "Dev",
+    "lastName": "Khan",
+    "gender": "Male",
+    "dateOfBirth": "1994-02-02",
+    "age": 32,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 178,
+    "email": "dev.khan110@example.com",
+    "phone": "+91 9800813010",
+    "languagesKnown": [
+      "English",
+      "Tamil"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "37 LPA",
+    "incomeLpa": 37,
+    "company": "Flipkart",
+    "designation": "Doctor",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Pathan",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      27,
+      32
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "25 LPA",
+      "55 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "New Lead",
+    "matchScore": 75,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=109"
+  },
+  {
+    "id": "tdc-111",
+    "firstName": "Priya",
+    "lastName": "Desai",
+    "gender": "Female",
+    "dateOfBirth": "2000-03-03",
+    "age": 26,
+    "country": "India",
+    "city": "Chennai",
+    "height": 152,
+    "email": "priya.desai111@example.com",
+    "phone": "+91 9800820401",
+    "languagesKnown": [
+      "English",
+      "Hindi",
+      "Telugu"
+    ],
+    "college": "Delhi University",
+    "degree": "B.Com",
+    "income": "35 LPA",
+    "incomeLpa": 35,
+    "company": "Zomato",
+    "designation": "Chartered Accountant",
+    "siblings": "3 siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "Occasionally",
+    "drinking": "No",
+    "motherTongue": "Gujarati",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "travel",
+      "cooking",
+      "theatre"
+    ],
+    "interests": [
+      "films",
+      "food trails",
+      "art"
+    ],
+    "preferredAgeRange": [
+      26,
+      31
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "M.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 88,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=110"
+  },
+  {
+    "id": "tdc-112",
+    "firstName": "Yash",
+    "lastName": "Reddy",
+    "gender": "Male",
+    "dateOfBirth": "1992-04-04",
+    "age": 34,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 180,
+    "email": "yash.reddy112@example.com",
+    "phone": "+91 9800827792",
+    "languagesKnown": [
+      "English",
+      "Marathi",
+      "Kannada"
+    ],
+    "college": "BITS Pilani",
+    "degree": "M.Tech",
+    "income": "39 LPA",
+    "incomeLpa": 39,
+    "company": "Deloitte",
+    "designation": "Consultant",
+    "siblings": "1 sibling",
+    "religion": "Sikh",
+    "caste": "Ramgarhia",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Tamil",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "reading",
+      "photography",
+      "cricket"
+    ],
+    "interests": [
+      "finance",
+      "technology",
+      "languages"
+    ],
+    "preferredAgeRange": [
+      29,
+      34
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "MBBS",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "27 LPA",
+      "57 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 65,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=111"
+  },
+  {
+    "id": "tdc-113",
+    "firstName": "Avni",
+    "lastName": "Nair",
+    "gender": "Female",
+    "dateOfBirth": "1998-05-05",
+    "age": 28,
+    "country": "India",
+    "city": "Pune",
+    "height": 154,
+    "email": "avni.nair113@example.com",
+    "phone": "+91 9800835183",
+    "languagesKnown": [
+      "English",
+      "Gujarati",
+      "Malayalam"
+    ],
+    "college": "IIM Bangalore",
+    "degree": "MBBS",
+    "income": "9 LPA",
+    "incomeLpa": 9,
+    "company": "Accenture",
+    "designation": "Marketing Manager",
+    "siblings": "No siblings",
+    "religion": "Jain",
+    "caste": "Digambar",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Telugu",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "fitness",
+      "trekking",
+      "yoga"
+    ],
+    "interests": [
+      "design",
+      "spirituality",
+      "startups"
+    ],
+    "preferredAgeRange": [
+      28,
+      33
+    ],
+    "preferredLocation": [
+      "Pune",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "CA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "10 LPA",
+      "39 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Match Sent",
+    "matchScore": 78,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=112"
+  },
+  {
+    "id": "tdc-114",
+    "firstName": "Rahul",
+    "lastName": "Singh",
+    "gender": "Male",
+    "dateOfBirth": "1990-06-06",
+    "age": 36,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 182,
+    "email": "rahul.singh114@example.com",
+    "phone": "+91 9800842574",
+    "languagesKnown": [
+      "English",
+      "Tamil",
+      "Punjabi"
+    ],
+    "college": "Symbiosis Pune",
+    "degree": "CA",
+    "income": "41 LPA",
+    "incomeLpa": 41,
+    "company": "Microsoft",
+    "designation": "UX Designer",
+    "siblings": "3 siblings",
+    "religion": "Buddhist",
+    "caste": "Mahar",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Kannada",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "music",
+      "theatre",
+      "travel"
+    ],
+    "interests": [
+      "food trails",
+      "art",
+      "social impact"
+    ],
+    "preferredAgeRange": [
+      31,
+      36
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Bangalore",
+      "Hyderabad"
+    ],
+    "preferredEducation": [
+      "BA Economics",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "29 LPA",
+      "59 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Meeting Scheduled",
+    "matchScore": 91,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=113"
+  },
+  {
+    "id": "tdc-115",
+    "firstName": "Zoya",
+    "lastName": "Gupta",
+    "gender": "Female",
+    "dateOfBirth": "1996-07-07",
+    "age": 30,
+    "country": "India",
+    "city": "Ahmedabad",
+    "height": 156,
+    "email": "zoya.gupta115@example.com",
+    "phone": "+91 9800849965",
+    "languagesKnown": [
+      "English",
+      "Telugu",
+      "Bengali"
+    ],
+    "college": "NIT Trichy",
+    "degree": "BA Economics",
+    "income": "11 LPA",
+    "incomeLpa": 11,
+    "company": "Byju's",
+    "designation": "Operations Lead",
+    "siblings": "1 sibling",
+    "religion": "Hindu",
+    "caste": "Reddy",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "Maybe",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Malayalam",
+    "familyType": "Nuclear",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "cooking",
+      "cricket",
+      "reading"
+    ],
+    "interests": [
+      "technology",
+      "languages",
+      "films"
+    ],
+    "preferredAgeRange": [
+      30,
+      35
+    ],
+    "preferredLocation": [
+      "Ahmedabad",
+      "Ahmedabad",
+      "Chennai"
+    ],
+    "preferredEducation": [
+      "B.Des",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "11 LPA",
+      "41 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Engaged",
+    "matchScore": 68,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=114"
+  },
+  {
+    "id": "tdc-116",
+    "firstName": "Vivaan",
+    "lastName": "Joshi",
+    "gender": "Male",
+    "dateOfBirth": "1988-08-08",
+    "age": 38,
+    "country": "India",
+    "city": "Hyderabad",
+    "height": 184,
+    "email": "vivaan.joshi116@example.com",
+    "phone": "+91 9800857356",
+    "languagesKnown": [
+      "English",
+      "Kannada",
+      "Urdu"
+    ],
+    "college": "Christ University",
+    "degree": "B.Des",
+    "income": "43 LPA",
+    "incomeLpa": 43,
+    "company": "Apollo Hospitals",
+    "designation": "Founder",
+    "siblings": "2 siblings",
+    "religion": "Muslim",
+    "caste": "Shia",
+    "wantKids": "Undecided",
+    "openToRelocate": "Maybe",
+    "openToPets": "Yes",
+    "dietPreference": "Non-Vegetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Punjabi",
+    "familyType": "Joint",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "photography",
+      "yoga",
+      "fitness"
+    ],
+    "interests": [
+      "spirituality",
+      "startups",
+      "finance"
+    ],
+    "preferredAgeRange": [
+      33,
+      38
+    ],
+    "preferredLocation": [
+      "Hyderabad",
+      "Hyderabad",
+      "Mumbai"
+    ],
+    "preferredEducation": [
+      "MS Computer Science",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "31 LPA",
+      "61 LPA"
+    ],
+    "maritalStatus": "Widowed",
+    "journeyStatus": "New Lead",
+    "matchScore": 81,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=115"
+  },
+  {
+    "id": "tdc-117",
+    "firstName": "Naina",
+    "lastName": "Chatterjee",
+    "gender": "Female",
+    "dateOfBirth": "1994-09-09",
+    "age": 32,
+    "country": "India",
+    "city": "Chennai",
+    "height": 158,
+    "email": "naina.chatterjee117@example.com",
+    "phone": "+91 9800864747",
+    "languagesKnown": [
+      "English",
+      "Malayalam"
+    ],
+    "college": "St. Xavier's College",
+    "degree": "MS Computer Science",
+    "income": "13 LPA",
+    "incomeLpa": 13,
+    "company": "Wipro",
+    "designation": "Software Engineer",
+    "siblings": "No siblings",
+    "religion": "Christian",
+    "caste": "Protestant",
+    "wantKids": "Yes",
+    "openToRelocate": "No",
+    "openToPets": "Yes",
+    "dietPreference": "Eggetarian",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Bengali",
+    "familyType": "Nuclear",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "trekking",
+      "travel",
+      "music"
+    ],
+    "interests": [
+      "art",
+      "social impact",
+      "design"
+    ],
+    "preferredAgeRange": [
+      32,
+      37
+    ],
+    "preferredLocation": [
+      "Chennai",
+      "Chennai",
+      "Delhi"
+    ],
+    "preferredEducation": [
+      "LLB",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "13 LPA",
+      "43 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Verified",
+    "matchScore": 94,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=116"
+  },
+  {
+    "id": "tdc-118",
+    "firstName": "Arjun",
+    "lastName": "Thomas",
+    "gender": "Male",
+    "dateOfBirth": "1999-10-10",
+    "age": 27,
+    "country": "India",
+    "city": "Mumbai",
+    "height": 186,
+    "email": "arjun.thomas118@example.com",
+    "phone": "+91 9800872138",
+    "languagesKnown": [
+      "English",
+      "Punjabi",
+      "Hindi"
+    ],
+    "college": "Anna University",
+    "degree": "LLB",
+    "income": "45 LPA",
+    "incomeLpa": 45,
+    "company": "Infosys",
+    "designation": "Product Manager",
+    "siblings": "1 sibling",
+    "religion": "Jain",
+    "caste": "Shwetambar",
+    "wantKids": "No",
+    "openToRelocate": "Yes",
+    "openToPets": "No",
+    "dietPreference": "Vegan",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Urdu",
+    "familyType": "Joint",
+    "familyValues": "Moderate",
+    "horoscopePreference": "Must match",
+    "hobbies": [
+      "theatre",
+      "reading",
+      "cooking"
+    ],
+    "interests": [
+      "languages",
+      "films",
+      "food trails"
+    ],
+    "preferredAgeRange": [
+      22,
+      27
+    ],
+    "preferredLocation": [
+      "Mumbai",
+      "Mumbai",
+      "Pune"
+    ],
+    "preferredEducation": [
+      "B.Tech",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "33 LPA",
+      "63 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Active Search",
+    "matchScore": 71,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=117"
+  },
+  {
+    "id": "tdc-119",
+    "firstName": "Riya",
+    "lastName": "Bose",
+    "gender": "Female",
+    "dateOfBirth": "1992-11-11",
+    "age": 34,
+    "country": "India",
+    "city": "Delhi",
+    "height": 160,
+    "email": "riya.bose119@example.com",
+    "phone": "+91 9800879529",
+    "languagesKnown": [
+      "English",
+      "Bengali",
+      "Marathi"
+    ],
+    "college": "Osmania University",
+    "degree": "B.Tech",
+    "income": "15 LPA",
+    "incomeLpa": 15,
+    "company": "Tata Consultancy Services",
+    "designation": "Data Analyst",
+    "siblings": "2 siblings",
+    "religion": "Buddhist",
+    "caste": "Neo Buddhist",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Jain",
+    "smoking": "No",
+    "drinking": "No",
+    "motherTongue": "Hindi",
+    "familyType": "Nuclear",
+    "familyValues": "Liberal",
+    "horoscopePreference": "Preferred",
+    "hobbies": [
+      "cricket",
+      "fitness",
+      "photography"
+    ],
+    "interests": [
+      "startups",
+      "finance",
+      "technology"
+    ],
+    "preferredAgeRange": [
+      34,
+      39
+    ],
+    "preferredLocation": [
+      "Delhi",
+      "Delhi",
+      "Bangalore"
+    ],
+    "preferredEducation": [
+      "MBA",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "15 LPA",
+      "45 LPA"
+    ],
+    "maritalStatus": "Never Married",
+    "journeyStatus": "Shortlisted",
+    "matchScore": 84,
+    "avatar": "https://images.unsplash.com/photo-1494790108377-be9c29b29330?auto=format&fit=crop&w=300&q=80&sig=118"
+  },
+  {
+    "id": "tdc-120",
+    "firstName": "Aditya",
+    "lastName": "Malhotra",
+    "gender": "Male",
+    "dateOfBirth": "1997-12-12",
+    "age": 29,
+    "country": "India",
+    "city": "Bangalore",
+    "height": 188,
+    "email": "aditya.malhotra120@example.com",
+    "phone": "+91 9800886920",
+    "languagesKnown": [
+      "English",
+      "Urdu",
+      "Gujarati"
+    ],
+    "college": "IIT Bombay",
+    "degree": "MBA",
+    "income": "47 LPA",
+    "incomeLpa": 47,
+    "company": "Reliance",
+    "designation": "Doctor",
+    "siblings": "3 siblings",
+    "religion": "Hindu",
+    "caste": "Kayastha",
+    "wantKids": "Yes",
+    "openToRelocate": "Yes",
+    "openToPets": "Yes",
+    "dietPreference": "Vegetarian",
+    "smoking": "No",
+    "drinking": "Occasionally",
+    "motherTongue": "Marathi",
+    "familyType": "Joint",
+    "familyValues": "Traditional",
+    "horoscopePreference": "Not required",
+    "hobbies": [
+      "yoga",
+      "music",
+      "trekking"
+    ],
+    "interests": [
+      "social impact",
+      "design",
+      "spirituality"
+    ],
+    "preferredAgeRange": [
+      24,
+      29
+    ],
+    "preferredLocation": [
+      "Bangalore",
+      "Pune",
+      "Ahmedabad"
+    ],
+    "preferredEducation": [
+      "B.Com",
+      "MBA",
+      "B.Tech"
+    ],
+    "preferredIncomeRange": [
+      "35 LPA",
+      "65 LPA"
+    ],
+    "maritalStatus": "Divorced",
+    "journeyStatus": "Match Sent",
+    "matchScore": 97,
+    "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=300&q=80&sig=119"
+  }
+]
