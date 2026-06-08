@@ -1,58 +1,131 @@
-# The Date Crew Matchmaking Dashboard
+# The Date Crew Matchmaker Dashboard
 
-Production-style MVP for an Indian matchmaking CRM built with Next.js 15, TypeScript, Tailwind CSS, shadcn-style UI primitives, Framer Motion, Zustand, API routes, and OpenAI-compatible AI endpoints.
+This project was built as part of the Full Stack Developer Internship assignment for The Date Crew.
 
-## Login
+The application is a matchmaking CRM dashboard that helps matchmakers manage customer profiles, view detailed biodata, track customer progress, record notes, and find suitable matches using a custom compatibility algorithm. The system also integrates AI-generated compatibility explanations to assist matchmakers in making informed recommendations.
 
-Email: `matchmaker@tdc.com`
+## Live Demo
 
-Password: `password123`
+https://matchmaker-puce.vercel.app/
+
+## GitHub Repository
+
+https://github.com/jayraj175coder/matchmaker
+
+## Login Credentials
+
+Email: [matchmaker@tdc.com](mailto:matchmaker@tdc.com)
+
+Password: password123
 
 ## Features
 
-- Protected login with persisted session state.
-- Premium SaaS dashboard with statistics, client table, search, filters, and age sorting.
-- 120 generated Indian matrimonial profiles across Mumbai, Delhi, Pune, Bangalore, Ahmedabad, Hyderabad, and Chennai.
-- Full customer detail pages with personal, contact, education, career, family, preferences, lifestyle, horoscope, hobbies, interests, and preferred partner fields.
-- Modular matchmaking engine with different scoring weights for male and female clients.
-- Top 10 match suggestions with score, label, reasons, AI compatibility explanation, and send-match workflow.
-- OpenAI API routes for compatibility explanations and personalized introductions.
-- Local fallback AI copy when `OPENAI_API_KEY` is not configured.
-- Notes CRUD, activity timeline, status tracking, dark mode, empty states, loading skeletons, toast feedback, and responsive layouts.
+### Authentication
+
+* Login screen for matchmakers
+* Protected routes
+* Session persistence
+
+### Dashboard
+
+* Customer listing dashboard
+* Search and filtering
+* Status tracking
+* Customer overview statistics
+* Responsive layout
+
+### Customer Profile
+
+Each customer profile contains:
+
+* Personal information
+* Contact details
+* Education details
+* Career information
+* Family background
+* Lifestyle preferences
+* Partner preferences
+* Additional matchmaking attributes
+
+### Matchmaking System
+
+* Gender-specific matching logic
+* Compatibility scoring
+* Top match recommendations
+* Match explanations
+* Send Match workflow
+
+### AI Integration
+
+* AI-generated compatibility explanations
+* Personalized introduction generation
+* Fallback responses when OpenAI is unavailable
+
+### CRM Features
+
+* Notes management
+* Activity timeline
+* Status updates
+* Match history tracking
 
 ## Tech Stack
 
-- Next.js 15 App Router
-- TypeScript
-- Tailwind CSS
-- shadcn-style Radix UI primitives
-- Framer Motion
-- Zustand with local persistence
-- Next.js API routes
-- OpenAI SDK
-- JSON dataset
+### Frontend
+
+* Next.js 15
+* TypeScript
+* Tailwind CSS
+* Framer Motion
+
+### State Management
+
+* Zustand
+
+### Backend
+
+* Next.js API Routes
+
+### AI
+
+* OpenAI API
+
+### Data Storage
+
+* JSON dataset
+* Local Storage persistence
 
 ## Setup
 
+Install dependencies:
+
 ```bash
 npm install
+```
+
+Start development server:
+
+```bash
 npm run dev
 ```
 
-Open `http://localhost:3000`.
+Open:
+
+```text
+http://localhost:3000
+```
 
 ## Environment Variables
 
-Create `.env.local`:
+Create a `.env.local` file:
 
-```bash
-OPENAI_API_KEY=your_openai_key
+```env
+OPENAI_API_KEY=your_openai_api_key
 OPENAI_MODEL=gpt-4o-mini
 ```
 
-If `OPENAI_API_KEY` is omitted, the app uses deterministic local fallback text so the dashboard remains fully usable for demos.
+The application works without an OpenAI API key by using locally generated fallback responses.
 
-## Scripts
+## Available Scripts
 
 ```bash
 npm run dev
@@ -61,87 +134,70 @@ npm run start
 npm run generate:profiles
 ```
 
-`npm run generate:profiles` regenerates `src/data/profiles.json` with 120 profiles.
-
-## Architecture
+## Project Structure
 
 ```text
 src/
-├── app/              Next.js routes, layouts, and API routes
-├── ai/               AI prompts and local fallback generators
-├── components/       App shell, route guard, theme toggle, UI primitives
-├── data/             Generated JSON profiles
-├── features/         Auth, CRM, customers, and matching UI modules
-├── lib/              Shared utilities
-├── services/         Profile access and matchmaking algorithm
-└── types/            Domain types
+├── app/
+├── components/
+├── features/
+├── services/
+├── ai/
+├── data/
+├── lib/
+└── types/
 ```
 
-The app keeps demo persistence in `localStorage` through Zustand stores:
+## Matching Logic
 
-- `tdc-auth`: login session
-- `tdc-crm`: notes, activity history, status overrides, and sent matches
+The matchmaking engine uses different scoring strategies based on customer gender.
 
-## Matching Algorithm
+For male customers, the algorithm considers:
 
-The engine lives in `src/services/matchmaking.ts`.
+* Age compatibility
+* Height compatibility
+* Income compatibility
+* Children preferences
+* Religion compatibility
+* Lifestyle compatibility
 
-For male clients, the score emphasizes:
+For female customers, the algorithm considers:
 
-- Age compatibility
-- Female younger or similar age
-- Income compatibility
-- Height compatibility
-- Children preference
-- Religion compatibility
-- Lifestyle and diet compatibility
+* Career compatibility
+* Education compatibility
+* Family values
+* Relocation preferences
+* Children preferences
+* Lifestyle compatibility
 
-For female clients, the score emphasizes:
+Each recommended match includes:
 
-- Career and income fit
-- Family values
-- Relocation compatibility
-- Family type
-- Children preference
-- Education compatibility
-- Lifestyle habits
+* Compatibility score
+* Match category
+* Key compatibility reasons
+* AI-generated explanation
 
-Each match returns:
+## AI Usage
 
-```json
-{
-  "score": 92,
-  "label": "High Potential Match",
-  "reasons": [
-    "Similar family values",
-    "Strong education match",
-    "Compatible relocation preferences"
-  ]
-}
-```
+AI is used to improve the matchmaking experience by generating compatibility insights and personalized introductions. These explanations help matchmakers better understand why a profile has been recommended.
 
-## AI Integration
+When an OpenAI API key is available, responses are generated using the OpenAI API. If the API is unavailable, the system automatically falls back to locally generated explanations.
 
-API routes:
+## Assumptions
 
-- `POST /api/ai/compatibility`
-- `POST /api/ai/introduction`
-
-Both routes call OpenAI when `OPENAI_API_KEY` exists. They catch provider failures and return local fallback text, which keeps the CRM resilient during demos and Vercel preview deployments.
+* Customer profiles are assumed to be verified.
+* Match recommendations are intended to assist matchmakers rather than replace human judgment.
+* Dummy profiles are used for demonstration purposes.
+* Compatibility scores are based on predefined business rules and profile attributes.
 
 ## Deployment
 
-1. Push the repository to GitHub.
-2. Import it in Vercel.
-3. Add `OPENAI_API_KEY` and optionally `OPENAI_MODEL`.
-4. Deploy with the default Next.js settings.
+The application is deployed on Vercel and can be accessed using the live link provided above.
 
-## Verification
+## Author
 
-The project has been verified with:
+Jayraj Sanas
 
-```bash
-npm run build
-```
+Email: [jayrajsanas175@gmail.com](mailto:jayrajsanas175@gmail.com)
 
-Note: npm currently reports vulnerabilities for the pinned `next@15.3.3` version. This version was pinned to satisfy the assignment target and to keep the local Windows build stable in this environment. For a real production launch, upgrade to the latest patched Next 15 release and rebuild in the deployment environment.
+GitHub: https://github.com/jayraj175coder
